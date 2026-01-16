@@ -1,0 +1,9 @@
+Using the Official Installation Script
+Download the Installation Script: Open your terminal and run the following command to download the Helm installation script:
+run 3 cmds and once
+1) curl https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3 | bash
+2) chmod 700 get_helm.sh
+3) ./get_helm.sh
+
+Verify Installation: After installation, you can verify that Helm is installed correctly by checking its version:
+1) helm version
